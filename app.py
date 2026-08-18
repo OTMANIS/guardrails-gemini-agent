@@ -52,7 +52,7 @@ def output_guardrail(response: str, sources: list) -> dict:
 
 def call_gemini(user_input: str) -> str:
     response = client.models.generate_content(
-        model="gemini-2.0-flash",
+        model="gemini-2.5-flash",
         contents=user_input
     )
     return response.text
